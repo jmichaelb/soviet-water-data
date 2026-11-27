@@ -1,0 +1,8 @@
+meas_id,flag,note,basis
+VukalovichZubarevAleksandrovKalinin1959:rho#00003,misprint:unresolved,out of sequence: v falls 0.0044 over 78 kgf/cm2 (next step 0.0042 over 133); -0.14 % from IAPWS-95 against -0.02 % for its neighbours; printed clearly; unresolved,print and series
+KirillinRumyantsev1953:rho#00046,misprint:unresolved,"v printed 38,21 (glyph 8 clear); 33,21 would fit (+0.06 %); unresolved",print and series
+KirillinRumyantsev1953:rho#00172,misprint:unresolved,"p out of order (226,11 -> 220,80 -> 232,33); 229,80 fits the order but not the value (IAPWS-95 v 3.93 at 229.80); unresolved",print and series
+KirillinRumyantsev1953:rho#00268,misprint:unresolved,"probably 450,02 (order 401,62 -> 4?0,02 -> 491,38; v 7,9936 fits 450,02 at -0.9 % like its neighbours, +4.3 % at 470,02)",print and series
+SheindlinSychevKhilalGorbunova1963:H#00012,suspect,"the authors: this point (350 C isotherm, 450 kg/cm2) ""по сравнению с данными других авторов завышена и выпадает из общей закономерности"" [too high compared with other authors and falls out of the general trend] (p. 80)",authors' statement (p. 80)
+KirillinUlybin1959c:rho#00048,misprint:unresolved,"v 4,798 lies -0.72 % from IAPWS-95 against -0.2...-0.3 % for its neighbours; printed clearly in both readings; unresolved",print and series
+KirillinUlybin1959c:rho#00062,misprint:unresolved,"v 7,823 lies -0.39 % from IAPWS-95 against -0.1 % for its neighbours; printed clearly in both readings; unresolved",print and series

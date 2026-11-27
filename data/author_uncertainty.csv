@@ -1,0 +1,36 @@
+dataset_id,applies_to,u_random_rel,u_systematic_rel,u_P_abs_MPa,u_P_rel,u_P_scale_rel,u_T_K,propagated_P_T,kind,coverage_k,per_row,note
+Sirota1970:cp,all,0.0005-0.001,0.003,,,,,,bound,,,limiting (summed) systematic 0.3 %; scatter 0.1 % below 4 C and 0.05 % above (p. 93)
+SirotaMaltsev1959:cp,all,0.001-0.002,0.002-0.004,,,,,,bound,,,systematic 0.2 % at low p and large dt and 0.4 % near the c_p maxima (summed terms); reproducibility 0.1-0.2 % (p. 12)
+SirotaMaltsev1960:cp,all,0.002-0.003,0.006,,,,,,bound,,,sum of possible systematic errors 0.6 % (p. 68)
+SirotaMaltsev1962a:cp,all,0.004-0.006,0.002-0.004,,,,,,bound,,,"systematic as in Sirota & Mal'tsev 1959; random = dt-reading deviations (mean 0.4 %, max 0.6 %)"
+SirotaMaltsev1962b:cp,all,0.005,0.002-0.004,,,,,,bound,,,random stated for the 60 kgf/cm2 isobar only (p. 73); systematic from the 1962a paper
+Sirota1963:cp,all,0.002-0.003,0.005,,,,,,bound,,,total systematic at 600-800 kgf/cm2 <= 0.5 % (pp. 59-60)
+SirotaGrishkov1966:cp,all,0.002-0.003,0.005,,,,,,bound,,,systematic near the maxima probably <= 0.5 % (p. 63)
+SirotaTimrot1956:cp,all,0.002-0.003,0.007-0.015,,,,,,bound,,yes,systematic incl. state-assignment errors 1.5 % near saturation at 120 kg/cm2 to 0.7 % at 40 kg/cm2 (p. 22); per-row value in measurements.sigma
+Sirota1958:cp,all,0.003,0.01-0.015,,,,,,bound,,yes,the authors' judgement from comparison with Koch and Knoblauch & Winkhaus (p. 11); per-row value in measurements.sigma
+Sirota1966:cp,all,,,,,,,,none,,,no uncertainty stated for these values
+RasskazovSheindlin1957:cp,all,,0.015,,,,,,bound,,,maximum error of order 1.5 %
+VukalovichSheindlinRasskazov1958:cp,all,,0.02,,,,,,bound,,,maximum error <= 2 % (p. 7)
+Anisimov1972:cp,all,,0.001,,,,,,not stated,,,'<= 0.1 %' (Engl. p. 317)
+Amirkhanov1969:cv,all,,0.015-0.05,,,,,,not stated,,yes,1.5-2 % to 500 C; 3 % at 800 C; 4 % where derivatives vary sharply; 4-5 % steel vessel above 650 C (pp. 49 and 72)
+KerimovAlieva1975:cv,all,,0.02,,,,,,not stated,,yes,vapour phase within +-2 % (p. 77)
+AmirkhanovKerimov1962:cv,all,,0.02-0.03,,,,,,not stated,,yes,2 % two-phase and liquid; 3 % vapour (p. 1101)
+Kerimov1968:cv,all,0.04-0.05,0.025-0.10,,,,,,not stated,,,scatter 4-5 %; 2.5 % earlier work; 10 % total within 0.3 C of T_c (pp. 78-81)
+RivkinAkhundov1962:rho,all,,0.0005-0.001,,0.0001,,0.01-0.02,,bound,,,"maximum total relative error of v <= 0.05 %, ~0.10 % at the last point of each isotherm; P +-0.01 % and T +-0.01-0.02 C (maximum)"
+Vukalovich1961:rho,all,,0.002,,,,,,not stated,,,overall accuracy 0.2 %; no budget
+Vukalovich1962:rho,all,,0.0025,,,,0.2,,not stated,,,v 0.25 %; T 0.2 C (0.02-0.05 % in v); 900 C points at >= 914.9 kgf/cm2 less accurate (piezometer volume grew 1.08 %)
+ChukanovSkripov1971:rho,all,,0.0006-0.0007,,,,0.1,,bound,,,"does not exceed 0.07 %, of which 0.04 % from the saturated-liquid reference (1969 tables)"
+RivkinAkhundov1963:rho,all,,0.0005-0.001,,0.0001,,0.02,,bound,,,"maximum total error of v <= 0.05 %, about 0.10 % at the last point (~50 kgf/cm2) of each isotherm; P +-0.01 %, T +-0.02 C (from Rivkin & Akhundov 1962); temperature scale not stated; near the critical inflection the authors say the tolerance should be stated in pressure (0.01 C = 0.025-0.030 kgf/cm2)"
+Rivkin1964:rho,all,0.00005,0.0003-0.00035,,0.0001,,0.01-0.02,,bound,,,"maximum total relative error of v <= 0.04 % on the isochores (systematic 0.03-0.035 % from the vessel volume, random < 0.005 %); T printed +-0.01-0.0,2 C (misprint, read 0.01-0.02); temperature scale not stated"
+Rivkin1964:psat,all,,,,0.0001,,0.01-0.02,,qualitative,,,no uncertainty for p_s; agreement within 0.02 kgf/cm2 of Osborne & Meyers 1934; readings 15-25 min after a change (Rivkin 1966: near-critical equilibrium needs > 2 h)
+RivkinTroyanovskaya1964:rho,all,,0.0005-0.001,,0.0001,,0.01-0.02,,bound,,,"maximum error <= 0.05 %, 0.10 % at low density; P 0.01 %, T 0.01-0.02 C; pressures corrected to round temperatures (up to 0.04 C, method not stated); temperature scale not stated"
+RivkinTroyanovskaya1964:psat,all,,,,0.0001,,0.01-0.02,,qualitative,,,no uncertainty; values reduced to the critical density (method not stated); within a run p_s falls by up to 0.03 bar from the liquid to the vapour side
+Rivkin1966:rho,all,,,,0.0001,,,,qualitative,,,"no number for v; differences of up to 0.10 kgf/cm2 (0.04 %) from the earlier VTI data are within the estimated limits of experimental error; near the critical point pressure still drifts 0.02-0.03 kgf/cm2 after 2 h; temperature stability printed 0.005-0.1 C (translation, probably 0.01)"
+Zubarev1977a:rho,all,,0.001-0.002,,,,0.03-0.04,,not stated,,,"specific volume ""within 0.1-0.2 %""; T maximum 0.03-0.04 K; deadweight gauges class 0.05"
+Zubarev1977b:rho,all,,0.002,,,,,,bound,,,"maximum error 0.2 % (piezometer volume 0.06-0.07 %, mass 0.04-0.06 %); T by Pt-Rh/Pt thermocouples, no number"
+Alexandrov1976a:rho,all,,,,,,,,none,,,no uncertainty stated; agrees with Kell & Whalley within 0.005 % at 0 C
+Mamedov1979:w,all,,,,,,,,none,,,secondary copy of Aleksandrov & Larkin 1976 rounded to 1 m/s; correlation within 4 m/s
+AlexandrovKochetov1979a:w,all,0.0002-0.0003,,,,,,no,sd,,,rms relative error 0.02-0.03 % excluding the errors of assigning T and p
+Evstefeev1979:w,all,,0.002,,,,0.1,,bound,,,"total ~0.2 % (p. 300: 'суммарной погрешности экспериментальных данных, которая составляет ~0,2%'); relative method, each isotherm anchored to equation [6] at two points; thermocouple 0.1 C"
+SheindlinSychevKhilalGorbunova1963:H,all,,,,,,,,bound,,,"maximum absolute error 2.2 kcal/kg (9.21 kJ/kg) at the highest parameters (1.8 enthalpy rise, <= 0.4 state assignment, 0.02 inlet enthalpy); scatter within +-1.25 kcal/kg (p. 81). Absolute, not relative: 0.3-0.5 % of the printed enthalpies"
+Evstefeev1978:w,all,,0.002,,,,0.1,,bound,,,"not stated in the source held (Skripov et al. 1988 Table 5.3); the series is that of Evstefeev et al. 1979 (intermediate isotherms, same method), whose stated total error ~0.2 % is taken"

@@ -1,0 +1,181 @@
+doc_id,doc_file,form,form_note,sha256,n_canonical_rows
+Holten2014:SM,Data tables/cp-Anisimov-et-al-1972.txt,distributed,,e044e57a8e7aa1ab23ca3524a61355d491e864ac26e2c207fd11e2cb1e9f0682,59
+Holten2014:SM,Data tables/cp-Sirota-et-al-1970.txt,distributed,,b45bb769a89bd471d1f0e4ab9f115fc8deb25756a172f3d98aec382b11e3d23c,0
+Holten2014:SM,Data tables/rho-Aleksandrov-et-al-1976.txt,distributed,,e2ea55eb3b2daa0a46745a92b8be30c903d542b24c61e680d34a7c859dd0e544,0
+Holten2014:SM,Data tables/rho-Borzunov-et-al-1974.txt,distributed,,b7137eb97af7d366fc4cb448ee9e7f8f7a074f5742086200ba7fa784b33b77cc,0
+Holten2014:SM,Data tables/w-Aleksandrov-Kochetov-1979.txt,distributed,,d6a0a93c583d5e7366a927c3a8a754ad47af4fec66918c6118c3eeae53676cdd,0
+Holten2014:SM,Data tables/w-Aleksandrov-Larkin-1976.txt,distributed,,8a9e52e6deb39ca28bb6a8be4ff8b0f1133237c7d2fa3147a05cd015d47ca199,0
+Sato1991:DB,bvuka67.dms,distributed,,0759ffc2b302ad5528cde4a660054c907a800604382756274cfad9290fbd32f1,0
+Sato1991:DB,csiro56.dms,distributed,,a53eda2a3add2590b07f4c6dc16a52d15ee95bdefe78c17f228dd9ba63849eea,0
+Sato1991:DB,csiro58.dms,distributed,,4c057429137f853a710da53cd349ba16240aa9cab097352f8d2d37b00b2bd42e,0
+Sato1991:DB,csiro59.dms,distributed,,aba021bb9e299402d689348b396c0d17af677d03e36da30776a59d6810185c36,0
+Sato1991:DB,csiro60.dms,distributed,,e6f34671e2d2d0677563f035e1761295b1e0707fa033c640344acbac6d6abeca,0
+Sato1991:DB,csiro62a.dms,distributed,,bbbb7d114a9222d6d16ea167c9cf37ab5bfc6ab2ed7c6774673d3ed7d90f0037,0
+Sato1991:DB,csiro62b.dms,distributed,,db25e7802fc1e38034c2d91f5cf3baae33660f558a21407ae27bd1e57e959988,0
+Sato1991:DB,csiro63.dms,distributed,,bc3ab8d06d6499e83bef79133c0e0930fe497e302d17015577a42399547b36ac,0
+Sato1991:DB,csiro63.sl,distributed,,f0f702e42cec0bdc1dec9375f553d7715e5940c4a939f91672505bef6208da97,0
+Sato1991:DB,csiro63.sv,distributed,,527e9fb410315fab01e150727870ea6278170835a475d575dcd013d388a49ebc,0
+Sato1991:DB,csiro66a.dms,distributed,,0b88bcbd2496aeb3818c2bbd194531d22d770ae622c084482275956aee24831d,0
+Sato1991:DB,csiro66b.dms,distributed,,d3c80fc1a17325715c512ddbab259826dfdc692bca6c45fc55fee351e21ebcbf,0
+Sato1991:DB,csiro68.dms,distributed,,a45bde0d8ed9d60d9037492d5396a82a8c9b28791a34c6cbed122fcf2f651b19,0
+Sato1991:DB,csiro70.dms,distributed,,ce8833d1a05f898947cad96f699e67f1c555755a060c30d23c292dd001c4f5d2,0
+Sato1991:DB,dalex76a.dms,distributed,,777b670df5d51f42780e451f70cc21ad73653701e7ec4659e3db3d5ed07406d8,0
+Sato1991:DB,dalex76b.dms,distributed,,b1e7a09645cd157f3c99bf86ecae21762776f7f8445cad6b0077e264cd6c9f6a,0
+Sato1991:DB,dborz70.dms,distributed,,74d5e9096acdfd7b7a4d88da745cec0cc38855f70bed58811cea341c7039dcd6,48
+Sato1991:DB,dchuk71.sh,distributed,,1b9b5c5282e8133e6b87ec249dc574de016a435413507e369880464939ae3003,0
+Sato1991:DB,devst77.sh,distributed,,0e5869c87437925c50835d6ea12b571649a4a9b12a3e8b377c53d6ff017230b1,0
+Sato1991:DB,dgrig74.dms,distributed,,21916bfeecffd65a783d4ee8074f860a44ce74409145d8c39f71f100b9e632d6,0
+Sato1991:DB,drivk62.dms,distributed,,032784fa058d9722b2d60509d8af7d5f4c69f176d132a1badfed94e9d401b006,0
+Sato1991:DB,drivk63.dms,distributed,,df352afa46d4e7a7e631dc9325e4d7ee4194fe9b4ae9033f85b72da4abefefdf,0
+Sato1991:DB,drivk64a.dms,distributed,,eabe553284de474e8437d124ba10bf58e2898163cde6d1b72d14bd77ac456889,0
+Sato1991:DB,drivk64b.dms,distributed,,ced666b59301774a7163d22d18ee9a2f3ddb446a3437823a217f5abdcb21d8be,0
+Sato1991:DB,drivk66.dms,distributed,,5c7f8b8419d543de99e72b68ba540eca6af3a6fa9b2a94cc3c8a3225c8c2fd69,0
+Sato1991:DB,dvuka61.m,distributed_annotated,distributed file with MATLAB comment markers added,696ecd599875115bb1c3188e6d7b3d716cb22531c146102b44472ade24aec774,0
+Sato1991:DB,dvuka62.m,distributed_annotated,distributed file with MATLAB comment markers added,5dc9b2ad3b3b39242dc0089cd7054bdec477d685ff823c1637eab5aad3783a34,0
+Sato1991:DB,dzhel69.sc,distributed,,a098c2f18e0a7ffe003ac3a387320430d0905f9f1594a8d194e9a3483d5dbcf8,0
+Sato1991:DB,dzuba77a.m,distributed_annotated,distributed file with MATLAB comment markers added,608c735be6d5c7a67ac547ec693c2d5e84ddbec06d290936491325ff7af05dae,0
+Sato1991:DB,dzuba77b.m,distributed_annotated,distributed file with MATLAB comment markers added,2e102fa0000bd9185ab23b3ebbc7e5ff1a610326b1af5f937d63ab3de0f2505b,0
+Sato1991:DB,eamir62.dms,distributed,,088dcbecb985c151ed9c255fcdf28d8201fb09138a4f83d4e3f1cdfe0221f70f,0
+Sato1991:DB,eamir69.dms,distributed,,8b37689e037620efc73f0fb11f8036fc6d76d82523eeb14c72b3fae94d65dcfd,0
+Sato1991:DB,ekeri68.dms,distributed,,16eb5173a6e19ee677754be1543a618f5389886f43971bd61f45f12d44d6cd31,0
+Sato1991:DB,ekeri75.dms,distributed,,d2675b9f452733c826ce03b3dc6fbd0fbf30787ed710d9b634fdd12c96405b00,0
+Sato1991:DB,hshei64.dms,distributed,,ceb6b96670e8f60c5cd68c1b76496d394dda203910cd249600a64af608c337b8,0
+Sato1991:DB,hvuka58.dms,distributed,,b0b92f7b4c8fa31dc3ca2cb4552f52f3126fa2cd421f4fa0861c4ee9a6c5f77f,0
+Sato1991:DB,hvuka62.dms,distributed,,15115e8000ebc29046baf36a1d9855b8b6b6ec20ce4deed40755f68d206f92af,0
+Sato1991:DB,hvuka63.dms,distributed,,f8be2b74d8da137a171e3a90567bb5fbe9e7bcc7cdf704a2842a3e188a1c8eed,0
+Sato1991:DB,jstas84.dms,distributed,,d22db4ad105ef00daee04887ffd40a9fadd61770b5fb9e6727c11eac66096127,0
+Sato1991:DB,privk64.dms,distributed,,28eff1f01bdb2f44bc4393b57a1959053a77aa63fa77c02a6b0a1ebc8dd86e98,0
+Sato1991:DB,walex76.dms,distributed,,bc7ecd17357556570cc951f52a8ab99f85b6706a30690e43fa1d8f62b16bc475,0
+Sato1991:DB,walex79a.dms,distributed,,a8e9b5d7792ed3c2d2c96a323cd04562d6e058f981cfd79d25506c8ecb4a3403,0
+Sato1991:DB,walex79b.dms,distributed,,00dd80feb1cfb225a6f22aa1bc29fbf928f92db3b7874288a8ee5a3b9baf74db,0
+Sato1991:DB,werok79.dms,distributed,,8e08fd53c45ab3b97d6e3801e2b95bf87e195e8d8e32a055222a1a52f731d922,0
+Sato1991:DB,werok80.dms,distributed,,7a34b4fb3a0babf78897e3eaa8166fe88e58ea1315989eede416bd8bc3dd74d4,0
+Sato1991:DB,wevst78.sh,distributed,,3a993d266db6ec09ce750eb280f4eb020fc9e46c7ddd0bc6ccb87a1c16dec712,0
+Sato1991:DB,wevst79.sh,distributed,,f4ed26d412d2e05dffc299563c956458acd5c97acdc22c0052658394627d65b0,0
+Sato1991:DB,wmame79.dms,distributed,,e07a03295e498dfd43c024fe09a6c9217b3fee0d6567239ad1186bcc2542b10b,0
+Sato1991:DB,wnovi68.dms,distributed,,be43ae583ce15fec1c1f0faabffcd1253f8c28faf957fd7f06ee5479bd057f3a,0
+WP2002:DataFiles,cp/cp-Sirota-1958,distributed,,04b3b1ebd5c454e839e47ef10ae7e4cb4fbf095932a282cf2ed8f48845735bb4,0
+WP2002:DataFiles,cp/cp-Sirota-Grishkov-1966,distributed,,efb808c22e0a0869170c051f96ea79b879783bfe08361be3adb8ad8651491bed,0
+WP2002:DataFiles,cp/cp-Sirota-Grishkov-1968,distributed,,de1b307188495a8d1033fcecd6310252a2a178cd2b5ddcdba355cfdef00937f7,0
+WP2002:DataFiles,cp/cp-Sirota-Maltsev-1959,distributed,,af624af5e9b5a0ee2c8a9fe41cb98a21bf6ebd510205f286157f1465098e53c8,0
+WP2002:DataFiles,cp/cp-Sirota-Maltsev-1960,distributed,,c3cd912517f466ade9da6be15bc9608019c7d1a2d46c22d0d367f9d9cb4715f5,0
+WP2002:DataFiles,cp/cp-Sirota-Maltsev-1962a,distributed,,7f68c8ee94e6f01050f2afae7e71f82157b886e77a54beea8ad4ea15c1d6c83b,0
+WP2002:DataFiles,cp/cp-Sirota-Maltsev-1962b,distributed,,39ab60fa5dcebf27ac3dd4be751270537da82c54c0b07fb5c1e02d04ca88ce6e,0
+WP2002:DataFiles,cp/cp-Sirota-Timrot-1956,distributed,,d9815d161301038fe2c1569656278a13db3350aebca0cb7e5b5098dfc7b0c4d4,0
+WP2002:DataFiles,cp/cp-Sirota-et-al-1963,distributed,,fe458c71b5c758e42565e13bfb11fee100fdda667c998c1f7fd8b4b2dd5c4ec2,0
+WP2002:DataFiles,cp/cp-Sirota-et-al-1966,distributed,,9b73b9d8714eb3d62aba6f044e4c84e88b6041291918b8233bc493ee190fd30e,14
+WP2002:DataFiles,cp/cp-Sirota-et-al-1970,distributed,,749534c8f53d1e20a4a24d86c6c706a70cc53f1b219f3d598f36fb715bedc36d,0
+WP2002:DataFiles,cpl/d-cpl-Sirota-1963,distributed,,65af3bf307697bce0438994da5cd20c2f671b50176befcd45add55ad8225d950,0
+WP2002:DataFiles,cpv/d-cpv-Sirota-1963,distributed,,da9e50514862bc4979a2f358b2b31a4d250af684908178dd7ad7700440a31874,0
+WP2002:DataFiles,p-rho-T/p-rho-T-Rivkin-Akhundov-1962,distributed,,3ec8049d2a109f48b0083f747ea80f921a8b3aa4af74b087502643327abca584,0
+WP2002:DataFiles,p-rho-T/p-rho-T-Rivkin-Akhundov-1963,distributed,,423273e14ec54462649d99c03ee8dc9ab1d228080fc856e5553060e0b908b4f1,0
+WP2002:DataFiles,p-rho-T/p-rho-T-Rivkin-Troyanovskaya-1964,distributed,,3bd5eb1f354b5983699f689e7ea13896a15c1d709facfc256bce69716ec8ce38,0
+WP2002:DataFiles,p-rho-T/p-rho-T-Rivkin-et-al-1966,distributed,,b80c43bfcb8f597f45b20e5ef9124779b418f301a24bc06e1f68ec98242aa1d1,0
+WP2002:DataFiles,p-rho-T/p-rho-T-Vukalovich-et-al-1961,distributed,,8bc76eb6477a4ac4ca911bf71681ccfb75236eab56c2690ccc9370fd81802769,0
+WP2002:DataFiles,p-rho-T/p-rho-T-Vukalovich-et-al-1962,distributed,,f76a905f44eb96ed404f4c681816a1d275ee548e914ad010ee77172381c9ffbc,0
+WP2002:DataFiles,psigma/psigma-Rivkin-et-al-1964,distributed,,bb00cdc4de434df608d387a0a983f58d4a1e7ee2b5bcc1176795405207d2bf6b,0
+WP2002:DataFiles,w/w-Alexandrov-Kochetov-1979,distributed,,2d5ad44ff4a3cad271250edaa60490f4ce368281a788434190a0ff079f33eb31,0
+WP2002:DataFiles,w/w-Alexandrov-Kochetov-1980,distributed,,661dabc491d67b0da5617152357dd050848f63579554b6998d3ed3a58ce7fcf6,0
+WP2002:DataFiles,w/w-Alexandrov-Larkin-1976,distributed,,3c363ac35df485358bd16247604a158960803200838c008d7914a1a1cd4db7f7,0
+WP2002:DataFiles,w/w-Mamedov-1979,distributed,,e9d109d3bc2177280d83d56cac6a0e52d149d2f6dd1a858de625708b4b775114,83
+WP2002:DataFiles,w/w-Novikov-Avdonin-1968,distributed,,c2e775a13cda1e505033f36ec8c6f35440eb27f5eb03246da1423c118c624f6c,0
+WP2002:DataFiles,wv/wv-Novikov-Avdonin-1968,distributed,,292005657311975eb277edb8a9de05c818efb325ab8c3d8d487ebd5ad24a8495,0
+Zubarev1977a,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),47e0e2921e71d7cbf162341f34ffd3243da4e48e245c7d6d5271670c8737f1f9,58
+Zubarev1977b,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),f2d4ba8a525d36122cc04fb56bb8f1879b053cc9579b4961a89f04f40461f031,54
+Sirota1970,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),11ce1f0427eca78ac5d5074569595a8be7710e982fab3646477dc9e64e1b3010,52
+Alexandrov1976a,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),e1502a6ef16b4df62d664ded49736961e808a40374861b58aefddd4c69373492,61
+AmirkhanovKerimov1962,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),03f18ee08f270d249dda008875dcca9f31d2f8e49993f59093f777e669434a47,10
+ChukanovSkripov1971,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),958ea598c19f01d6851c72ca1484808fcc4669547b183286de559c83500aab12,123
+ChukanovSkripov1971,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),a2e39a7d0a5696121cd679fc64e33598bee689c39f5e5c6efe5abc6037fce6d6,56
+ErokhinKalyanov1979,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),38b0ecb49880565fde911be6d247d622aefa7faac8488b7cc0ca83ea0a717e15,135
+ErokhinKalyanov1979,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),f7a8acd497a7785cfda11ca9d71d2c765bf2b5cdb494133a9c4d0d582474f1f5,91
+ErokhinKalyanov1979,Table 3,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),94c1a4f0c8acdfed071b1081e79dfe6186150e1ebc06fbc7f4a953d799ff4d1e,13
+Evstefeev1979,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),71bfba59065053cd51cc48ecefda6598240a49815b6797f8513f68b1a3d62de5,53
+RivkinAkhundov1963,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),1663c64585d13811e2e0348540dcfbdbf9b040578ace5bf937c010fe7b68c149,190
+Sirota1958,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),cd7cf6dad622974cd74c5a22ab8e3764b04a5317201dd2391a40e17423211763,29
+Sirota1963,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),9b73fc5b3f9ba2dd74276bc6e06bcd04d056518c6563a14346f051c2eb643383,58
+SirotaMaltsev1959,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),4f26c510d8e83a07a1c6900d435292b81b4997e5726f9ffc1d1c80a6ba355634,57
+SirotaMaltsev1959,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),090a0d51d4939d663cad542e1bdd89e48eae91dc3db67890f5d61c234f6d0246,173
+SirotaTimrot1956,table,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),b5a896f1d24b9f1a0a66a2f2ebf7feb387c449aa1aa0e4fb948e4b46cf459895,62
+Vukalovich1961,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),54428f566b35804db40c59c024ecc448769050acff6eab66ecdbaa09f37fea0b,175
+Vukalovich1962,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),79f3aae94d79ea056f5d53501ebb1978b553a278e83ac3895cd0068a706845f3,147
+Vukalovich1963,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),35a9807790ff12eaa138f10e52cb1177aab7e5f48349002bdec3cb39d0231626,72
+Vukalovich1963,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),f6f4d201cfbc5950890c3c9f24a60fd6aa517e4e0d9c90b357059405d72691ce,67
+Vukalovich1963,Table 3,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),e84b60dd93c9a37f1c282a7db52aa4fb0218a40b2813411ba5600bd64d34253d,89
+Vukalovich1963,Table 4,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),ccbb21867172a010ca041a8337b7285e9e3a62351c35cfdabeb851eadfe8d5c2,68
+Vukalovich1963,Table 5,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),4881aec19539e5ec9ee80f7722a1924801c52a210acdee29990c96456d80a7dc,41
+Vukalovich1963,Table 7,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),b6125a16779576f0ea01994ff5efa1eff77464977eba5fe300fa241021fd2e2a,21
+Vukalovich1963,Table 8,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),94ef88898eba27ddd4aba05c3cfbfbad03d9505649f3f9a3483464f031404b5c,21
+Vukalovich1963,Table 9,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),1037dc145876db29ba17e6589ce9790dee629013a00be918c619efdfe6d09831,13
+Vukalovich1963,Table 10,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),5b44a3e8ee157851481f4b7c8f2ec2bdf0b80391df70447981f7e4859f8dc01e,17
+Vukalovich1963,Table 11,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),d8334b9aa0cf242640f046ecb1b90de55848168a7346298c07bf4d183c5dd879,23
+Vukalovich1963,Table 6,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),e647f5fe2ce953912476c69aab4c06a6f9b0481d1d5d845979ee86441d23f888,15
+AlexandrovKochetov1979a,Table (unnumbered),transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),caa8eb885c24493cf3aa376efc6aa9518be290e19e97b9a7e490e1f654db8e8d,60
+RivkinTroyanovskaya1964,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),0936669e2310b9a089daf620edefde4760bdf1647fa93863c84bd945097ef2b4,316
+RivkinTroyanovskaya1964,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),5401f5be24f913d4f9bf0d4e342e080f80428fd970f1d52206a33c7d3e29305e,10
+SirotaGrishkov1966,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),52fa608e34fd3446b7fcbf2c4b0dc34af20a20f7120e53c5c49b49e2081ef67a,13
+SirotaGrishkov1966,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),6693561ee75e50661d9ffc6c7a4d6235c3eab130a6ff692a69aff0a448da2e2d,47
+SirotaMaltsev1962a,Table,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),dcfa79c570e2ed455ddb88488ab65ad9285f93026e3f3aa14e7cb4ce04d92b42,379
+RivkinAkhundov1962,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),772f8882a32e39c4a28a2ee61c29e20424eac982d0ed6733cfd4e67bb3e3ff02,252
+RivkinAkhundov1962,Table 3,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),53347f8cc7983c864cf93622ad5f7633696ace049b76ab675935bf64f290cd93,45
+RivkinAkhundov1962,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),f9bef4aa36aa1fe9f973e436b899a4ace53cb511fd83155d466096dc3234afd1,7
+Rivkin1964,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),73f1d8cce5e7f8c90a61b640229741dd2fa24b7d6a6b5d9a3ddd861ab469ab3f,18
+Rivkin1964,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),7fd08684a5ca9e4ead47ae21bb8c4dc71db078a5de40997a7407be37f9315469,121
+ErokhinKalyanov1980,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),17ef9005ea81fe05f8fa5d5f8a66327daedae227cf406c9addd795cc6c29bc53,219
+Evstefeev1977,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),4291400912a43cb5f29bd178e02ca5512cc27bceaeee771c4df040b83da6b597,56
+Kerimov1968,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),36a61893231ad0232d12feec747ee5bf7ec75da0cd18f0365fe4573ea96a996a,52
+Kerimov1968,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),e5d9d58b13e0be607a954393f59dac111ca9a8b13186b14ac82367efb61ce09a,158
+KerimovAlieva1975,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),860c213f86791051c23a16454f1e317cdce4eaf4fd86601769650b23c9e26ae9,315
+Rivkin1966,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),082c4cb6dc3ab34ab6832ceabaf69b2ea14f9dafd022104d3b68c44891720b9d,106
+SheindlinGorbunova1964,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),7002d3d75c4507ea5b887377306a17bb20dd9b765f7554106c4e522ecbddadec,19
+SheindlinGorbunova1964,Table 5,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),f8bfe53ee8a239b92d33fb7434555741cf3aff871169f9c0b1554caf1f014f30,17
+SheindlinGorbunova1964,Table 3,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),5867c378e05f0b14ef0d14dbd741549ccc9d202a2712a97d051f00cb4b618bcb,36
+Zheleznyi1969,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),f88dea987962465fdb2afe241e24c7dc2bfacb0aa9d61d40108bdb964c64036b,36
+SirotaMaltsev1960,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),b8a692349ee64c04685d1ad80f2baa3537c9151637c13617cd0050f6fe5d1aa8,26
+Vukalovich1958,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),c23ff242a7d8c10e66365e12f526ae7c910ebd3afc2e6fcaab9c349937a35e3b,9
+Vukalovich1958,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),6f6a5b368047efc2698511e1772db1844507b91301790bf5ac059c8459ac2a86,7
+Vukalovich1958,Table 3,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),8cf8f4c1b17b48d99507540532b2508673ec39c91464a861ad44d926d13ecf12,8
+Vukalovich1958,Table 4,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),57c4cd6fd2acad72608ef89876008e5be40eccc0cb1d8d6249af34461a3645ef,6
+Vukalovich1958,Table 5,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),c35ad2f72619e2865a509789f3bcf4df0e70787bcb4642132008b386e7f9364f,6
+Vukalovich1958,Table 6,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),efcfdc140ff8feac4c208ea4590240b872dbfc22a977fb21963b4d715785cff6,6
+Vukalovich1958,Table 7,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),b01a00b94d19a21a3a57683c3e04eb9d3db41cbacb56fa535a67e216788c0263,6
+SirotaMaltsev1962b,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),04361e9aab1ce13a81d5352c169ea0f5c4a548db9c417125327ab92902217e54,61
+Grigoryev1974,Table 3,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),14d756588123ef40772b65ce7a184458fd67dec228c9afc36d8626c30459e678,123
+Grigoryev1974,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),e58468adfae759d751cb6624eb1eb761c36d375f79c05a752d1c3cccb7043721,9
+AlexandrovLarkin1976,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),47c4c733e2789c88a3d4a3a64c3d1fc0fe0179c0675d7a64b1d4a332d585ac38,195
+Amirkhanov1969,Table I,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),55e1c60512cf1e1f3b017b30370666cf7bf8898364c0daf87d482d21d8469023,898
+Amirkhanov1969,Table II,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),60a74824b90836e459ac1c28a40160c1bf0384633b1dce83f3631124e9934d44,132
+Sirota1963b,Table,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),b1863b65fc46d8fd0ce66a9688f8ad3ae2711b742e06b8699da7dd751a95fd7a,88
+Alexandrov1976b,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),481dd520f0d1e3608e2d8b2378e4da18d74789dc20e7481f681c8ff40cbf9a06,96
+AlexandrovKochetov1980,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),a825543f0346f81ae5338ff20fafa8122998e14b8f54c689e17e7074c917582a,37
+Stasenko1984,Table,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),c91835fe3ade39655bd35b00ad515e70a67cc09a17dcfe05214a4461def5217f,12
+NovikovAvdonin1968,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),746e7e4771f13200f9a05dd48d10be6b1aea1256a2eb5903fe3aee6a871fcbee,50
+NovikovAvdonin1968,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),61c817968dcdcf03757d49d5033fa9c98a74ee60a8ef610be2b2331cc12db7c3,99
+Amirkhanov1969,Table III,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),65b3d8b31bddeb1a851f0c7380212f4a297194b9d0f90784805ad2da244cb6c7,108
+VukalovichSheindlinRasskazov1958,Table,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),3b3da8099e146d64607ac46efe9c63d45a6e2377cc45b7736c6a1cf80c489b69,116
+Vukalovich1967,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),ac2d6a76f61774b5553f59f63ed0a96be05b83384883381d2b11c49c4088be9f,32
+RasskazovSheindlin1957,Table_p83,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),26fcc6b8cb80ea31e48211b1ac29389a57f94074a867d5ee8d1fe5dbdd7f8c0c,317
+VukalovichZubarevPrusakov1962,Table 1,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),f189f47b844a3e3c4a7c7dd60ca532536763f818fecd712a8780e6a9bc58297b,147
+VukalovichZubarevPrusakov1962,Table 2,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),b68477b1d03c4506ff11cd54688d5d9def0dfd10bb657d4b21fc44090055d6cc,52
+VukalovichZubarevPrusakov1962,Table 3,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),ea2f6830fe14136d566d0254fe26f41f756846849f4aaaa87081938542177a0c,88
+VukalovichZubarevPrusakov1962,Table 4,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),dcdb23f48abf9ded15d189431e634f362191de3793760a69ae048d56dc66aafd,71
+VukalovichZubarevPrusakov1962,Table 5,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),e5a2b816e1bf1e75a7889da4e6f20245c9b7014a0432e1c168f743e7fe5f2147,82
+VukalovichZubarevPrusakov1962,Table 6,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),b745056d18b020ce5669d32088de6bc9f019fd31922764ec99fe2e133f882e76,32
+VukalovichZubarevPrusakov1962,Table 7,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),34c47936e8982dd4bce6c1c53b7513b0b70240fc267ca6d56c90ba9b6b6b21c5,33
+VukalovichZubarevPrusakov1962,Table 8,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),4fbe061ddfff37f3ba641e5e79bab59787ead269b3f63e1f1130d885a2db6979,7
+VukalovichZubarevPrusakov1962,Table 9,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),adb7fa71e96a86e865865164ab28dd69e36ec2353de5d533e13012b6adefec54,3
+Knudson2012:SM,Table I,transcription,"transcription from the printed paper (verbatim tokens; two independent readings of the page images, identical)",ecc9a39370cd8879d78545fae85a4739213bd65f9f88724181d1a7856a66deaa,8
+Podurets1972,text p. 376,transcription,"transcription from the printed paper (page image and OCR text, identical)",a90826f14b578220772b733d8ea48acfc17a650b4ad998970810472519e60154,1
+Volkov1980,Table I,transcription,transcription from the printed paper (verbatim tokens; verified twice against the page images),8c416a997450244e5a376f7ef1dcf5307d1831ec9bffd908a7a7742cf3515cea,2
+Borzunov1974,Table 3,transcription,transcribed from the print (pp. 193-195; photographs of the book); consistency C_exp = 1 - rho0/rho checked row by row,d12e294aabfa2446c7e8940e01a3b26d18c87082346294d8d0dceaafd0821ece,67
+Skripov1988:book,Table 4.3,transcription,"transcription from the page images (checked against h2o_db, all values equal)",d17eae62eae01236ab54453df6ea223723f053079796a60e5583e1bd43d0559e,0
+Skripov1988:book,Table 5.3,transcription,"transcription from the page images (checked against h2o_db, all values equal)",c53ed9623903250d027e4c89b60ba960f8c1d1961961970fc93ba2ebace8dc95,56
+Sheindlin1954,Table 2,transcription,transcription from the printed paper (verbatim tokens),98fe3d6cad7d265c93e3e991174f17da14591f4f8c55c80ab9c6094205e5bae3,240
+VukalovichZubarevAleksandrovKalinin1959,Table p. 76,transcription,,4f86329f8015c9ad3002de1c5336e0c2c9a892b87ced8e4758fe29db4ad013e3,77
+KirillinUlybin1958,Tables 1-3,transcription,,2fbdba4e240cf53bed7922cf8d2f860d6e17acdacd0dc50e5475752ceb7718f8,29
+KirillinRumyantsev1953,Tables 1-3,transcription,,bdfc090e8bdc9d2f71344dc9add75bd6bfd3098dba9a5fb0845fb509824e7c47,269
+TsederbergAleksandrovKhasanshin1972,Table 1,transcription,,8b6b5bdb7b506ab51683729fa8d1311cd6f3a908d8a1d13691aab21c726dff1c,15
+SheindlinSychevKhilalGorbunova1963,Table 1,transcription,,405cf5fb54a07ccb8c5eecdd34fae8995c63983c11863e138439ea1407366b3d,20
+KirillinUlybin1959a,Tables 1-3,transcription,,02c041fb5c74881a5ffee148281b78d30a5b8ef804667b04cf86e19d5211a7b8,27
+KirillinUlybin1959c,Table 1,transcription,,c62aab70732997b51d7e296f70b775fb8b924f816c8539405cdceacd95ecabdb,80
+KirillinZubarev1955,Table 1,transcription,,b371dc1851c5bb1069b84b3abc3d33192109687a568fbfa3befa6073bfabd6b3,133

@@ -1,0 +1,156 @@
+{
+ "source": "h2o_db (lbf-thermo-db)",
+ "source_commit": "49ec00bdedeb0712b92f29f3d1e382dbe44551dd",
+ "source_dirty": false,
+ "exported": "2026-11-27T22:51:16",
+ "review": "SovietReview2026",
+ "n_datasets": 71,
+ "n_measurements": 8508,
+ "files": [
+  {
+   "path": ".github/workflows/check.yml",
+   "sha256": "e2bf27e09527ebea646b3376ade1adaf53ecc50a9cba38bffebd0535e3ee38a2"
+  },
+  {
+   "path": ".gitignore",
+   "sha256": "a3a7cd00cbed05a12ce6d9abf4ddcaf9a3923224a36706e483ac185038cc979f"
+  },
+  {
+   "path": "CITATION.cff",
+   "sha256": "fdbf9696e9139879c28daf12c749f71bea499495c288633aa37b4472294552da"
+  },
+  {
+   "path": "DATA_DICTIONARY.md",
+   "sha256": "bc28c1bc2d6858b9eab3bd4fa1d94c9ea0471bcb0a1babc14286171e6b00b27c"
+  },
+  {
+   "path": "LICENSE",
+   "sha256": "cb71469863f7c1ebc2f26b0dc00aa9adc63620364446e7602f0a60a75f3c179c"
+  },
+  {
+   "path": "LICENSE-DATA",
+   "sha256": "d042120c5801820fbbc3110e1c164f5ce84813448ea030c5cdb9e604bcf0714b"
+  },
+  {
+   "path": "README.md",
+   "sha256": "b6582810f533e1cb9b5dbfa750403e83d0174a78f0f58a652f37f0e380899cb8"
+  },
+  {
+   "path": "code/check_subset.py",
+   "sha256": "b638bf08abd93316ff9111183732286bace49a21cb2eda9ebe751e097ce3d5fa"
+  },
+  {
+   "path": "code/iapws95.py",
+   "sha256": "21d4d4a21cfee7c4dcabccf8cf8c14ce8b69653313a22926416c068e7ea0e559"
+  },
+  {
+   "path": "code/review_assessments.py",
+   "sha256": "44a84dfbbf8c2b90edffdf615fbd3eceadf2d3c759d299eda0600811a4f4ca63"
+  },
+  {
+   "path": "code/review_comparisons.py",
+   "sha256": "e854c654765fc7860020a2edc5411d26964a78e391101a147f55156b0716c1fe"
+  },
+  {
+   "path": "code/sirota_peak.py",
+   "sha256": "2332ce013ebd50eaf6bcbb7cecfc35138e0a0ebbcae4e08d09b914c6d11e74a2"
+  },
+  {
+   "path": "code/soviet_data.py",
+   "sha256": "77f580cee1cd798cb187d7a047739d872108229800913abde2d197981b4c6df7"
+  },
+  {
+   "path": "data/author_uncertainty.csv",
+   "sha256": "c454de493c10d54eb1335df778ead92c752d77b5f72a7080f123145973e79291",
+   "rows": 35
+  },
+  {
+   "path": "data/compiler_assessments.csv",
+   "sha256": "91b9d8a4221b300ab785683105b51015449961e05bbbc847cc6e7e6a8428ce5f",
+   "rows": 87
+  },
+  {
+   "path": "data/copies.csv",
+   "sha256": "0c240d001d9baf689b4e4319c79c1404e7ecec08329bed4c60a4e1864a78c03b",
+   "rows": 16519
+  },
+  {
+   "path": "data/corrections.csv",
+   "sha256": "4cede2d92cbf5f9c338baffc4f6b78f39e6af332eb04b887c244439cd49420ad",
+   "rows": 117
+  },
+  {
+   "path": "data/datasets.csv",
+   "sha256": "671b9f430950ddc54600948d04a2da3993797e3c51bcceaa04528ff780332676",
+   "rows": 71
+  },
+  {
+   "path": "data/discrepancies.csv",
+   "sha256": "d7fdd6b0935ec0d091aeca185754ccd3830e929b2ba96ecb2f93dd5ef1fc9ce5",
+   "rows": 3871
+  },
+  {
+   "path": "data/doc_files.csv",
+   "sha256": "1ba4e0380e26e2ee4114ec8b37dab16a41815bbe4f0e8b392d879435d0aba978",
+   "rows": 180
+  },
+  {
+   "path": "data/documents.csv",
+   "sha256": "20dc620aee80794daf582552884cac07d443e9b161e3b615e2a0a42cc778445b",
+   "rows": 61
+  },
+  {
+   "path": "data/measurements.csv",
+   "sha256": "54dd1869c9442d0290256005dc2cd302ff9c3061f9b40a2aec7d55077bd745ff",
+   "rows": 8508
+  },
+  {
+   "path": "data/methods.csv",
+   "sha256": "f0e9d3ee2f5961f392cee1295215ec9414d4a0f3e468d7afa115a5ac5a02526c",
+   "rows": 65
+  },
+  {
+   "path": "data/misprints.csv",
+   "sha256": "5b03b2ad0bb663a2dff0b1fea7c71227bebb683201981cc84bb1296fe4bfa834",
+   "rows": 141
+  },
+  {
+   "path": "data/nuisances.csv",
+   "sha256": "4126332cfbb58efd55deab721e749a91e09634f82458cbbf8b690bdc900c4f3b",
+   "rows": 12
+  },
+  {
+   "path": "data/paper_refs.csv",
+   "sha256": "f20a818aac6c71a9e60a0652beec414eba323113c51f619f00c4d8ed2a1a0bc7",
+   "rows": 61
+  },
+  {
+   "path": "data/papers.csv",
+   "sha256": "5a88a2401516dfaa62f1b3e2384c8ae58e55b7d5e5e4f25d06c3852500a19bb3",
+   "rows": 61
+  },
+  {
+   "path": "data/review_assessments.csv",
+   "sha256": "c10e204b4b52486accd2821c4f02acd7ad437a4e248ab21ddba1541c4f088348",
+   "rows": 71
+  },
+  {
+   "path": "data/review_categories.csv",
+   "sha256": "d44d36681da2d555453597bce9ab27c502997d9048ce7d0c9f7d08924d7d4406",
+   "rows": 8508
+  },
+  {
+   "path": "data/row_flags.csv",
+   "sha256": "0df10106576717f6b0f1b61d989b69f13d3409de44c61c68b0cb95ef1fd73ea5",
+   "rows": 7
+  },
+  {
+   "path": "paper/review_totals.tex",
+   "sha256": "37e26b5a4dc72ccb564e2fac659f7f4e5316fda4e353a439c02ff8e24111ec75"
+  },
+  {
+   "path": "requirements.txt",
+   "sha256": "8f993afbd8fd12ea8bd0b64ec75393ca1d2b267eb440a6eb7685c553fc6e9443"
+  }
+ ]
+}

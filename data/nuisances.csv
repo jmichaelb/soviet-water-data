@@ -1,0 +1,13 @@
+review,nuisance_id,dataset_ids,select,form,parameter,params,prior_centre,prior_sd,unit,shared,basis,note
+SovietReview2026,VTI5658-flowmeter,SirotaTimrot1956:cp;Sirota1958:cp,all rows,level,b,,0,0.07,%,one parameter for both data sets,flowmeter temperature (20 ± 3 °C) and the three printed decimals of the flowmeter water c_p (Sirota & Belyakova 1959 Table 1),about the per-isobar values of the authors' 1966 re-reduction (fixed correction)
+SovietReview2026,SirotaTimrot1956-isobar,SirotaTimrot1956:cp,per isobar: P_MPa = 1.9613; 3.9227; 5.884; 7.8453; 9.8066; 11.768,level,b,,0,1.5,%,one parameter per isobar (six),authors' stated systematic error 0.7-1.5 %,calorimeter systematic error
+SovietReview2026,Sirota1958-level,Sirota1958:cp,all rows,level,b,,0,0.75,%,one parameter,authors' error above 400 °C (rebuilt calorimeter),
+SovietReview2026,SirotaMaltsev1962a-level,SirotaMaltsev1962a:cp,all rows,level,b,,0,0.6,%,one parameter,authors' stated systematic error,
+SovietReview2026,SirotaMaltsev1962a-T,SirotaMaltsev1962a:cp,isobars: P_MPa = 22.5651; 23.536; 24.5166; 26.9683,temperature offset,beta,,0,0.05,K,one parameter for the four near-critical isobars,the authors' erratum (-0.05 K) is the fixed correction; the prior allows departure from it,printed pressures used
+SovietReview2026,Sirota1963-level,Sirota1963:cp,all rows,level,b,,0,0.5,%,one parameter,authors' stated systematic error,
+SovietReview2026,Sirota1970-b0,Sirota1970:cp,all rows,level linear in T,b0,T0_K = 303.15; dT_K = 10,0,0.3,%,one parameter,authors' limiting systematic error 0.3 %,y = y_pub [1 + b0 + b1 (T - T0)/dT]
+SovietReview2026,Sirota1970-b1,Sirota1970:cp,all rows,level linear in T,b1,T0_K = 303.15; dT_K = 10,0,0.3,%,one parameter,authors' limiting systematic error 0.3 %,error that grows below the flowmeter temperature
+SovietReview2026,VZP1962-h0,VukalovichZubarevPrusakov1962:H,all rows,enthalpy offset,h0,,0,0.2,kJ/kg,one parameter,condensate reference enthalpy (Vukalovich's tables) not printed,h = h_pub + h0
+SovietReview2026,VZP1962-level,VukalovichZubarevPrusakov1962:H,all rows,level on i - i_k,b,i_k = condensate enthalpy,0,0.1,%,one parameter,cooling-water heat (mainly its heat capacity),
+SovietReview2026,Vukalovich1963-h0,Vukalovich1963:H,all rows,enthalpy offset,h0,,0,0.2,kJ/kg,one parameter,condensate reference enthalpy (Vukalovich's tables) not printed,h = h_pub + h0
+SovietReview2026,Vukalovich1963-level,Vukalovich1963:H,all rows,level on i - i_k,b,i_k = condensate enthalpy,0,0.1,%,one parameter,cooling-water heat (mainly its heat capacity),

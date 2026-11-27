@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the paper and this repository."
+title: "Soviet laboratories and the thermodynamics of water, 1953-1984: data and analysis"
+type: dataset
+authors:
+  - family-names: Brown
+    given-names: J. Michael
+    affiliation: "Department of Earth and Space Sciences, University of Washington"
+license: CC-BY-4.0
+version: "0.0-dryrun"
+preferred-citation:
+  type: article
+  title: "Soviet laboratories and the thermodynamics of water, 1953-1984: a laboratory-by-laboratory review of the printed record"
+  authors:
+    - family-names: Brown
+      given-names: J. Michael
+  status: submitted
