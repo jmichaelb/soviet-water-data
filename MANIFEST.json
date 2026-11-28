@@ -1,8 +1,8 @@
 {
  "source": "h2o_db (lbf-thermo-db)",
- "source_commit": "9537ac26e2c50ad5f949702a31cc3df8dbd2dec4",
+ "source_commit": "6654af9ad91577765ae36116f29b9631e6b3465c",
  "source_dirty": false,
- "exported": "2026-11-28T15:55:54",
+ "exported": "2026-11-28T20:13:17",
  "review": "SovietReview2026",
  "n_datasets": 71,
  "n_measurements": 8508,
@@ -116,7 +116,7 @@
   },
   {
    "path": "data/nuisances.csv",
-   "sha256": "7558d7f00f04a3c2be36398294a44fdf12cfd76b7f154e060d4fdc90c1faf117",
+   "sha256": "811d6014fd655e702b6ae1d3b8778840d01d646e0b5461300663c023911f3335",
    "rows": 15
   },
   {
