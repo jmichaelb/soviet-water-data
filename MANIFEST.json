@@ -1,8 +1,8 @@
 {
  "source": "h2o_db (lbf-thermo-db)",
- "source_commit": "49ec00bdedeb0712b92f29f3d1e382dbe44551dd",
+ "source_commit": "9537ac26e2c50ad5f949702a31cc3df8dbd2dec4",
  "source_dirty": false,
- "exported": "2026-11-27T22:51:16",
+ "exported": "2026-11-28T15:55:54",
  "review": "SovietReview2026",
  "n_datasets": 71,
  "n_measurements": 8508,
@@ -49,7 +49,7 @@
   },
   {
    "path": "code/review_comparisons.py",
-   "sha256": "e854c654765fc7860020a2edc5411d26964a78e391101a147f55156b0716c1fe"
+   "sha256": "04bda03d66b0094f9d620f09331e442356e3c920c2c091f59622dcb2e18429ea"
   },
   {
    "path": "code/sirota_peak.py",
@@ -76,8 +76,8 @@
   },
   {
    "path": "data/corrections.csv",
-   "sha256": "4cede2d92cbf5f9c338baffc4f6b78f39e6af332eb04b887c244439cd49420ad",
-   "rows": 117
+   "sha256": "7aeb9fa70745e07c36d9efd610d307c46589cbc8b7eb8857e641f1f46a023b8a",
+   "rows": 133
   },
   {
    "path": "data/datasets.csv",
@@ -101,7 +101,7 @@
   },
   {
    "path": "data/measurements.csv",
-   "sha256": "54dd1869c9442d0290256005dc2cd302ff9c3061f9b40a2aec7d55077bd745ff",
+   "sha256": "6daacd8a75e2c5a6d06e4200f3511fce484a6b93a6eeaf47c8a76a934a3747bb",
    "rows": 8508
   },
   {
@@ -116,8 +116,8 @@
   },
   {
    "path": "data/nuisances.csv",
-   "sha256": "4126332cfbb58efd55deab721e749a91e09634f82458cbbf8b690bdc900c4f3b",
-   "rows": 12
+   "sha256": "7558d7f00f04a3c2be36398294a44fdf12cfd76b7f154e060d4fdc90c1faf117",
+   "rows": 15
   },
   {
    "path": "data/paper_refs.csv",
@@ -136,7 +136,7 @@
   },
   {
    "path": "data/review_categories.csv",
-   "sha256": "d44d36681da2d555453597bce9ab27c502997d9048ce7d0c9f7d08924d7d4406",
+   "sha256": "7ff98e5d6b18377e0d5326e66f490b8fb1670d4788d056a99c2804dcda19e74b",
    "rows": 8508
   },
   {

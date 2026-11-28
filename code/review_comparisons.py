@@ -114,7 +114,7 @@ g = q('KirillinRumyantsev1953:rho'); iso388 = (g.T_K - 661.18).abs() < 0.3; crit
 pc_ = lambda x, a=10, b=90: f'{100*np.nanpercentile(x, a):+.1f} to {100*np.nanpercentile(x, b):+.1f} %'
 hi388 = g[iso388 & (g.P_MPa > 25)].rel_v
 C.append(('Kirillin & Rumyantsev 1953 volumes: away from the critical region, critical region (640-680 K, 150-600 kg/m3, 388 C excluded), 388 C isotherm above 25 MPa',
-          'v -0.5 to +0.7 % away (10th-90th); critical region median +0.7 %, 90th percentile +1.8 %; 388 C above 25 MPa +0.8 to +2.7 %',
+          'v -0.5 to +0.6 % away (10th-90th); critical region median +0.7 %, 90th percentile +1.8 %; 388 C above 25 MPa +0.8 to +2.7 %',
           f'away {pc_(g[~crit & ~iso388].rel_v)}; critical region median {100*g[crit].rel_v.median():+.1f} %, 90th {100*np.nanpercentile(g[crit].rel_v, 90):+.1f} %; 388 C above 25 MPa {100*hi388.min():+.1f} to {100*hi388.max():+.1f} %'))
 g = q('Sirota1970:cp'); im = g.groupby(g.P_MPa.round(1)).rel.mean() * 100
 C.append(('Sirota et al. 1970: isobar means', '+0.12 to +0.32 % above IAPWS-95 (isobar means)', f'isobar means {im.min():+.2f} to {im.max():+.2f} % (19.6 MPa {im.iloc[0]:+.2f}, 98 MPa {im.iloc[-1]:+.2f}); rows {100*g.rel.min():+.2f} to {100*g.rel.max():+.2f} %'))
