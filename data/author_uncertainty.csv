@@ -34,3 +34,7 @@ AlexandrovKochetov1979a:w,all,0.0002-0.0003,,,,,,no,sd,,,rms relative error 0.02
 Evstefeev1979:w,all,,0.002,,,,0.1,,bound,,,"total ~0.2 % (p. 300: 'суммарной погрешности экспериментальных данных, которая составляет ~0,2%'); relative method, each isotherm anchored to equation [6] at two points; thermocouple 0.1 C"
 SheindlinSychevKhilalGorbunova1963:H,all,,,,,,,,bound,,,"maximum absolute error 2.2 kcal/kg (9.21 kJ/kg) at the highest parameters (1.8 enthalpy rise, <= 0.4 state assignment, 0.02 inlet enthalpy); scatter within +-1.25 kcal/kg (p. 81). Absolute, not relative: 0.3-0.5 % of the printed enthalpies"
 Evstefeev1978:w,all,,0.002,,,,0.1,,bound,,,"not stated in the source held (Skripov et al. 1988 Table 5.3); the series is that of Evstefeev et al. 1979 (intermediate isotherms, same method), whose stated total error ~0.2 % is taken"
+AlexandrovLarkin1976:w,"t <= 100 C, p > 0.1 MPa",0.00005,0.0001-0.00015,,,,,,bound,,,"""does not exceed 0.01-0.015 %"", excluding state-assignment errors; random = reproducibility <= 0.005 % (p. 76)"
+AlexandrovLarkin1976:w,100 < t <= 250 C,0.00005,0.0002,,,,,,bound,,,"0.02 %, excluding state-assignment errors (p. 76)"
+AlexandrovLarkin1976:w,t > 250 C,0.00005,0.00015-0.0002,,,,,,bound,,,"0.015-0.020 %, excluding state-assignment errors (p. 76)"
+AlexandrovLarkin1976:w,p = 0.1 MPa,0.00005,0.00008,,,,,,bound,,,0.008 % at atmospheric pressure (p. 76)

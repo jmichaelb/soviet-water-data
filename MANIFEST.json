@@ -1,8 +1,8 @@
 {
  "source": "h2o_db (lbf-thermo-db)",
- "source_commit": "88d0e1d0658666f901695d80458ab277c1ffc68a",
+ "source_commit": "53b7911b7d9a166b077409db784f5522cefdacf1",
  "source_dirty": true,
- "exported": "2026-12-03T12:48:04",
+ "exported": "2026-12-03T19:57:23",
  "review": "SovietReview2026",
  "n_datasets": 72,
  "n_measurements": 8604,
@@ -61,8 +61,8 @@
   },
   {
    "path": "data/author_uncertainty.csv",
-   "sha256": "c454de493c10d54eb1335df778ead92c752d77b5f72a7080f123145973e79291",
-   "rows": 35
+   "sha256": "b93f3b166ea3d35325fa474f80bc91a985ce432ad83759d8fe4abe339703455b",
+   "rows": 39
   },
   {
    "path": "data/compiler_assessments.csv",
@@ -71,7 +71,7 @@
   },
   {
    "path": "data/copies.csv",
-   "sha256": "21fa1b169f48a7130423a9b5558c747e2169a59e981babd906bb6e0e1b9ded29",
+   "sha256": "6cd9755ed54f01dd7f011d2c2755f6e2dce562a6cdc830338c0141edd3b4c2fc",
    "rows": 16615
   },
   {
@@ -86,8 +86,8 @@
   },
   {
    "path": "data/discrepancies.csv",
-   "sha256": "d7fdd6b0935ec0d091aeca185754ccd3830e929b2ba96ecb2f93dd5ef1fc9ce5",
-   "rows": 3871
+   "sha256": "826656f391fb42ee445c0040cc025d8be17a4ea48c4dfb171fd86598cfdce682",
+   "rows": 3872
   },
   {
    "path": "data/doc_files.csv",
@@ -101,12 +101,12 @@
   },
   {
    "path": "data/measurements.csv",
-   "sha256": "ca44528b920645f9899ea64ca0162166ae8cd43f77b18f87512485de03a22772",
+   "sha256": "d08b842c88a5dd2c76614a966782495f659418145036c8c010d0c2f1f9fe3df8",
    "rows": 8604
   },
   {
    "path": "data/methods.csv",
-   "sha256": "fdcdcb24304e484a1b48dc67183dbd7a4c8ff55126f9d97d4adde90500de9bc4",
+   "sha256": "d1043471351c09aa0b68c93bf1df1c46f9532e1c357a2e45487507f710d707dd",
    "rows": 66
   },
   {
@@ -116,17 +116,17 @@
   },
   {
    "path": "data/nuisances.csv",
-   "sha256": "bd5d8dbcbece5cc97f1993c8651e568557415c42015560c3b8971b74bc11151b",
-   "rows": 19
+   "sha256": "6900a7bb13609275105498e86d1c18f3afa44a13ad783187a6a65aab782dbcc2",
+   "rows": 23
   },
   {
    "path": "data/paper_refs.csv",
-   "sha256": "f40642f438410ce8535df9671e11f45485c6338f10bbe04a349e3d3925de6d6f",
+   "sha256": "44b98e7eca6bd1546ff0ee0939eb80878e2be16e5435a5649bc25051bfcfdbbe",
    "rows": 62
   },
   {
    "path": "data/papers.csv",
-   "sha256": "a10cdd0ea4b4b2109ccc6c95474a60a37a883a61f014c65d736b8d6a6ede4a20",
+   "sha256": "916fe60df166f28b59e605ac6d8d30644e4247a80fac69899575d7f0107978ca",
    "rows": 62
   },
   {
