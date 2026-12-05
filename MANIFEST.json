@@ -1,8 +1,8 @@
 {
  "source": "h2o_db (lbf-thermo-db)",
- "source_commit": "1867e45059dc1fcf955a82f22c025aadd11318de",
+ "source_commit": "4ab54eb5816bcf4e9244a90fdf6ed47c900ba66a",
  "source_dirty": false,
- "exported": "2026-12-05T01:41:41",
+ "exported": "2026-12-05T19:30:22",
  "review": "SovietReview2026",
  "n_datasets": 72,
  "n_measurements": 8604,
@@ -111,7 +111,7 @@
   },
   {
    "path": "data/misprints.csv",
-   "sha256": "5b03b2ad0bb663a2dff0b1fea7c71227bebb683201981cc84bb1296fe4bfa834",
+   "sha256": "f075637a95dc01f82ff8fd934445159eed49c1b1630c1d0dc6825cad6bc86e65",
    "rows": 141
   },
   {
