@@ -1,8 +1,8 @@
 {
  "source": "h2o_db (lbf-thermo-db)",
- "source_commit": "b039fad732070aaccb15292182c590e144417758",
+ "source_commit": "490a5f9c73c0a90ce4a67a5dfa2c2237b34c03e9",
  "source_dirty": true,
- "exported": "2026-12-07T04:24:16",
+ "exported": "2026-12-07T18:54:59",
  "review": "SovietReview2026",
  "n_datasets": 72,
  "n_measurements": 8604,
@@ -76,8 +76,8 @@
   },
   {
    "path": "data/corrections.csv",
-   "sha256": "7aeb9fa70745e07c36d9efd610d307c46589cbc8b7eb8857e641f1f46a023b8a",
-   "rows": 133
+   "sha256": "f59772fa97dd63f2cf954288d220c2bc234e5f57399b05206e3878959c4e4e56",
+   "rows": 132
   },
   {
    "path": "data/datasets.csv",
@@ -101,7 +101,7 @@
   },
   {
    "path": "data/measurements.csv",
-   "sha256": "ef30d9b092aa8543e91161ee71e59088697784aa31503ead5cfb89867a23313e",
+   "sha256": "db079fdf87d929656b03a0ee1ff84fb39eca8111426b9aaa77f36fe77e105683",
    "rows": 8604
   },
   {
@@ -116,7 +116,7 @@
   },
   {
    "path": "data/nuisances.csv",
-   "sha256": "f9558376541552dd7e531253cdee31a35081216470117233ce3ec3f2d54df328",
+   "sha256": "2b418630317a825f241fae692893f217957cbf63b7a85a12b0f10d08eed65439",
    "rows": 26
   },
   {
