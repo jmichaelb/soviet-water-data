@@ -114,7 +114,7 @@ corrections are in `policy/adjustments.csv`; a nuisance measures any remaining d
 prior is centred on zero. Information for users of the data: the fit configuration (`policy/fit_nuisances.csv`) is separate.
 `nuisance_id` · `dataset_ids` (`;`-separated) · `select` (all rows, or the isobars / per-isobar groups it applies to, P_MPa as stored) ·
 `form` (`level`: y = y_pub (1 + b); `level linear in T`: y = y_pub [1 + b0 + b1 (T − T0)/dT]; `temperature offset`: evaluated at
-T_pub + beta; `enthalpy offset`: h = h_pub + h0; `level on i - i_k`: level on the enthalpy difference from the condensate) ·
+T_pub + beta; `enthalpy offset`: h = h_pub + h0; `level on i - i_k`: level on the enthalpy difference from the condensate; `anchored level`: a level per group that is not estimated and has no prior, set so that the group matches the equation of state being fitted at a stated anchor state, for data that took their level from an outside table or equation) ·
 `parameter` · `params` (constants of the form) · `prior_centre`, `prior_sd`, `unit` (Gaussian prior) · `shared` (which points share
 one parameter) · `basis` (where the width comes from) · `note`.
 
