@@ -14,4 +14,9 @@ preferred-citation:
   authors:
     - family-names: Brown
       given-names: J. Michael
+  year: 2026
+  journal: "Journal of Physical and Chemical Reference Data"
   status: submitted
+  doi: 10.48550/arXiv.2612.19462
+  url: "https://arxiv.org/abs/2612.19462"
+  notes: "Preprint: arXiv:2612.19462 [physics.chem-ph]"

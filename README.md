@@ -3,9 +3,10 @@
 Data and scripts accompanying
 
 > J. M. Brown, *Soviet laboratories and the thermodynamics of water, 1953–1984: a laboratory-by-laboratory review of the
-> printed record* (submitted).
+> printed record*, submitted to J. Phys. Chem. Ref. Data (2026); preprint
+> [arXiv:2612.19462](https://arxiv.org/abs/2612.19462) [physics.chem-ph], https://doi.org/10.48550/arXiv.2612.19462.
 
-The repository holds the 71 data sets (8,508 values) assessed in the review: water data measured in Soviet laboratories
+The repository holds the 72 data sets (8,604 values) assessed in the review: water data measured in Soviet laboratories
 (VTI, MEI, the Dagestan branch of the Academy of Sciences, Baku, the Ural Polytechnic Institute, Grozny, Taganrog, VNIIFTRI and
 others), each value traced to its printed source, with the corrections, assessments and compiler comparisons given in the paper.
 

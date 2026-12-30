@@ -17,7 +17,7 @@
   },
   {
    "path": "CITATION.cff",
-   "sha256": "fdbf9696e9139879c28daf12c749f71bea499495c288633aa37b4472294552da"
+   "sha256": "1c9c68ec5ab3ebdf6566478b7e59961c0e9f4c00856beb3640c62d05e1c3e6d6"
   },
   {
    "path": "DATA_DICTIONARY.md",
@@ -33,7 +33,7 @@
   },
   {
    "path": "README.md",
-   "sha256": "b6582810f533e1cb9b5dbfa750403e83d0174a78f0f58a652f37f0e380899cb8"
+   "sha256": "1a26f4f3a3ff6bcb9f420138f9a37e817965e50af2655e7c39f99b163ef804d1"
   },
   {
    "path": "code/check_subset.py",
