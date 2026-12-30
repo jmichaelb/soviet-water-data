@@ -7,7 +7,7 @@ authors:
     given-names: J. Michael
     affiliation: "Department of Earth and Space Sciences, University of Washington"
 license: CC-BY-4.0
-version: "0.0-dryrun"
+version: "1.0"
 preferred-citation:
   type: article
   title: "Soviet laboratories and the thermodynamics of water, 1953-1984: a laboratory-by-laboratory review of the printed record"
