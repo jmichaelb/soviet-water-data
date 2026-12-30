@@ -51,4 +51,5 @@ obtained from publishers and libraries.
 ## Licence
 
 Data (`data/`, `DATA_DICTIONARY.md`): CC BY 4.0 (`LICENSE-DATA`). Code (`code/`): MIT (`LICENSE`).
-Please cite the paper and this repository (`CITATION.cff`).
+Please cite the paper and this repository (`CITATION.cff`). The repository is archived at Zenodo:
+https://doi.org/10.5281/zenodo.25816133 (all versions), https://doi.org/10.5281/zenodo.25816134 (version 1.0).
